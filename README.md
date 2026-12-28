@@ -142,6 +142,8 @@ Working software you can run, fork, or learn from.
 | **[ISMS Builder](https://github.com/coolstartnow/isms-builder)** | AGPL-3.0 | Self-hosted ISMS covering ISO 27001, NIS2, GDPR, BSI Grundschutz, EU AI Act, ISO 9001, CRA, EUCS. SQLite or MariaDB backend. By Claude Hecker. |
 | **[Paolo Carner — NIS2 SMB Toolkit](https://github.com/paolocarner/nis2-sme-toolkit)** | CC BY 4.0 | RTF + Excel templates: gap assessment with GDPR + ISO 27001 crosswalks, executive briefing, incident response playbook. Belgium and Netherlands focus. By BARE Consulting. |
 | **[NISD2 platform](https://www.nisd2.eu)** | Hosted SaaS | NIS2 + GDPR compliance platform with 49 BSIG-aligned requirements, 47-lesson management training, supplier portal, gap assessment. EU-baseline structure with national-supplement lookups. |
+| **[cra-watch](https://github.com/ntoledo319/cra-watch)** | MIT | CLI and GitHub Action that checks lockfiles and CycloneDX/SPDX SBOMs against OSV.dev and CISA KEV for CRA Article 14 active-exploitation triage. |
+| **[pld-watch](https://github.com/ntoledo319/pld-watch)** | MIT | CLI and GitHub Action that checks declared runtimes and frameworks against endoflife.date for EU Product Liability Directive (2024/2853) EOL exposure. |
 
 ---
 
